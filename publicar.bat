@@ -25,7 +25,7 @@ if errorlevel 1 (
   exit /b 1
 )
 
-git push
+git -c "credential.helper=" -c "credential.helper=!gh auth git-credential" push
 if errorlevel 1 (
   echo   ERROR al subir. Revisa tu conexion a internet.
   echo.
