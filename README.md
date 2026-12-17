@@ -4,17 +4,32 @@ Portafolio interactivo de **Ninjack**: modelado 3D (high & low poly), texturizad
 mundos e historias y planos cinematográficos. Incluye visores 3D en tiempo real
 de los modelos de la carpeta `Modelos 3d`.
 
+## 🌐 Publicada en internet
+
+**https://ninjack15.github.io/**
+
+Para compartirla basta con mandar ese link: se abre en cualquier navegador,
+celular o computadora, sin descargar nada.
+
 ---
 
-## Cómo verlo
-
-Los navegadores no permiten cargar los `.fbx` directamente desde el disco
-(`file://`), así que se necesita un servidor local:
+## Cómo verla en tu computadora
 
 1. Doble clic en **`iniciar.bat`** (Windows).
 2. Abre **http://localhost:8123** en tu navegador.
 
 > Si prefieres otro puerto, edita `$port = 8123` en `server.ps1`.
+
+---
+
+## Cómo actualizar la página publicada
+
+1. Modificá los archivos (`index.html`, `css/styles.css`, etc.).
+2. Doble clic en **`publicar.bat`**.
+3. En ~1 minuto los cambios ya están en https://ninjack15.github.io/
+
+> La primera vez que publiques puede pedirte iniciar sesión de GitHub:
+> seguí los pasos en pantalla (código de un solo uso en github.com/login/device).
 
 ---
 
@@ -36,6 +51,7 @@ Portafolio/
 │   └── Fusil.fbx
 ├── server.ps1          ← servidor local
 ├── iniciar.bat         ← atajo para arrancar el servidor
+├── publicar.bat        ← sube los cambios a internet (GitHub Pages)
 └── README.md
 ```
 
@@ -105,5 +121,11 @@ quieres que aparezca en el menú, agrega un enlace en `<nav class="nav__links">`
 
 ## Publicarlo
 
-Sube la carpeta a cualquier hosting estático (GitHub Pages, Netlify, Vercel,
-itch.io, etc.). No hay build ni dependencias: es HTML/CSS/JS puro.
+Ya está publicada en **https://ninjack15.github.io/** mediante **GitHub Pages**.
+
+- **Repositorio:** https://github.com/Ninjack15/ninjack15.github.io
+- Esta carpeta es un repositorio de git: los cambios se suben con
+  **`publicar.bat`** (o con `git add -A && git commit && git push`).
+- No hay build ni dependencias: es HTML/CSS/JS puro, así que también podés
+  volver a subirla a cualquier otro hosting estático (Netlify, Vercel,
+  itch.io, etc.) arrastrando la carpeta.
