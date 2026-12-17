@@ -1,0 +1,4 @@
+@echo off
+title NINJACK - Portafolio (servidor local)
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0server.ps1"
+pause
